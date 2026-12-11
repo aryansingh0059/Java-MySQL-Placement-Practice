@@ -1,0 +1,61 @@
+# Java — 50 exercises
+
+Java 11 or later. Each file has a standalone main method and sample data.
+
+```bash
+javac BinarySearch.java
+java BinarySearch
+```
+
+## Exercise index
+
+1. [HelloWorld](HelloWorld.java)
+2. [Arithmetic](Arithmetic.java)
+3. [EvenOdd](EvenOdd.java)
+4. [LargestOfThree](LargestOfThree.java)
+5. [LeapYear](LeapYear.java)
+6. [GradeCalculator](GradeCalculator.java)
+7. [MultiplicationTable](MultiplicationTable.java)
+8. [SumNaturalNumbers](SumNaturalNumbers.java)
+9. [Factorial](Factorial.java)
+10. [Fibonacci](Fibonacci.java)
+11. [PrimeCheck](PrimeCheck.java)
+12. [PrimesInRange](PrimesInRange.java)
+13. [ReverseNumber](ReverseNumber.java)
+14. [PalindromeNumber](PalindromeNumber.java)
+15. [ArmstrongNumber](ArmstrongNumber.java)
+16. [GcdLcm](GcdLcm.java)
+17. [DigitSum](DigitSum.java)
+18. [StarPattern](StarPattern.java)
+19. [ArrayMinMax](ArrayMinMax.java)
+20. [ArrayAverage](ArrayAverage.java)
+21. [SecondLargest](SecondLargest.java)
+22. [ReverseArray](ReverseArray.java)
+23. [LinearSearch](LinearSearch.java)
+24. [BinarySearch](BinarySearch.java)
+25. [BubbleSort](BubbleSort.java)
+26. [SelectionSort](SelectionSort.java)
+27. [InsertionSort](InsertionSort.java)
+28. [MatrixAddition](MatrixAddition.java)
+29. [MatrixMultiplication](MatrixMultiplication.java)
+30. [StringReverse](StringReverse.java)
+31. [StringPalindrome](StringPalindrome.java)
+32. [VowelCount](VowelCount.java)
+33. [CharacterFrequency](CharacterFrequency.java)
+34. [AnagramCheck](AnagramCheck.java)
+35. [WordCount](WordCount.java)
+36. [RemoveDuplicates](RemoveDuplicates.java)
+37. [ArrayListDemo](ArrayListDemo.java)
+38. [HashMapDemo](HashMapDemo.java)
+39. [HashSetDemo](HashSetDemo.java)
+40. [StackDemo](StackDemo.java)
+41. [QueueDemo](QueueDemo.java)
+42. [ClassAndObject](ClassAndObject.java)
+43. [Encapsulation](Encapsulation.java)
+44. [Inheritance](Inheritance.java)
+45. [Polymorphism](Polymorphism.java)
+46. [Abstraction](Abstraction.java)
+47. [InterfaceDemo](InterfaceDemo.java)
+48. [ExceptionHandling](ExceptionHandling.java)
+49. [FileHandling](FileHandling.java)
+50. [StreamApi](StreamApi.java)

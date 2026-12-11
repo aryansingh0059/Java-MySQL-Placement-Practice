@@ -1,0 +1,8 @@
+// Exercise 01: Hello World
+import java.util.*;
+
+public class HelloWorld {
+    public static void main(String[] args) throws Exception {
+        System.out.println("Hello, Java!");
+    }
+}
